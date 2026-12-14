@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="400" viewBox="0 0 940 400">
+  <rect width="940" height="400" fill="#0a0b0d"/>
+  <rect x="16" y="16" width="908" height="368" rx="12" fill="#0e1013" stroke="rgba(255,255,255,0.08)"/>
+
+  <text x="36" y="46" fill="#eceef1" font-size="15" font-weight="600" font-family="Inter,system-ui,sans-serif">
+    Bias–Variance Phase Transition vs. Bridge Angle θ — IBM FakeTorino (N = 4,000 shots)
+  </text>
+
+  <rect x="72" y="68" width="560" height="260" rx="6" fill="#0b0d0f" stroke="rgba(255,255,255,0.08)"/>
+  <line x1="72" y1="276.0" x2="632" y2="276.0" stroke="rgba(255,255,255,0.07)" stroke-dasharray="3 4"/><text x="62" y="280.0" text-anchor="end" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.08</text><line x1="72" y1="224.0" x2="632" y2="224.0" stroke="rgba(255,255,255,0.07)" stroke-dasharray="3 4"/><text x="62" y="228.0" text-anchor="end" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.17</text><line x1="72" y1="172.0" x2="632" y2="172.0" stroke="rgba(255,255,255,0.07)" stroke-dasharray="3 4"/><text x="62" y="176.0" text-anchor="end" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.25</text><line x1="72" y1="120.0" x2="632" y2="120.0" stroke="rgba(255,255,255,0.07)" stroke-dasharray="3 4"/><text x="62" y="124.0" text-anchor="end" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.33</text><line x1="72" y1="68.0" x2="632" y2="68.0" stroke="rgba(255,255,255,0.07)" stroke-dasharray="3 4"/><text x="62" y="72.0" text-anchor="end" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.42</text><line x1="72.0" y1="68" x2="72.0" y2="328" stroke="rgba(255,255,255,0.05)"/><text x="72.0" y="346" text-anchor="middle" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.10</text><line x1="110.1" y1="68" x2="110.1" y2="328" stroke="rgba(255,255,255,0.05)"/><text x="110.1" y="346" text-anchor="middle" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.20</text><line x1="167.2" y1="68" x2="167.2" y2="328" stroke="rgba(255,255,255,0.05)"/><text x="167.2" y="346" text-anchor="middle" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.35</text><line x1="243.3" y1="68" x2="243.3" y2="328" stroke="rgba(255,255,255,0.05)"/><text x="243.3" y="346" text-anchor="middle" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.55</text><line x1="357.6" y1="68" x2="357.6" y2="328" stroke="rgba(255,255,255,0.05)"/><text x="357.6" y="346" text-anchor="middle" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">0.85</text><line x1="632.0" y1="68" x2="632.0" y2="328" stroke="rgba(255,255,255,0.05)"/><text x="632.0" y="346" text-anchor="middle" fill="#9aa1ab" font-size="10.5" font-family="ui-monospace,Menlo,monospace">1.57</text>
+  <polyline fill="none" stroke="#e2a93b" stroke-width="2.5" points="72.0,110.2 110.1,107.7 167.2,111.3 243.3,118.3 357.6,130.6 632.0,174.5"/>
+  <polyline fill="none" stroke="#4cc38a" stroke-width="2.5" points="72.0,156.9 110.1,157.8 167.2,158.8 243.3,161.6 357.6,173.1 632.0,212.6"/>
+  <circle cx="72.0" cy="110.2" r="4.2" fill="#e2a93b"/><circle cx="72.0" cy="156.9" r="4.2" fill="#4cc38a"/><circle cx="110.1" cy="107.7" r="4.2" fill="#e2a93b"/><circle cx="110.1" cy="157.8" r="4.2" fill="#4cc38a"/><circle cx="167.2" cy="111.3" r="4.2" fill="#e2a93b"/><circle cx="167.2" cy="158.8" r="4.2" fill="#4cc38a"/><circle cx="243.3" cy="118.3" r="4.2" fill="#e2a93b"/><circle cx="243.3" cy="161.6" r="4.2" fill="#4cc38a"/><circle cx="357.6" cy="130.6" r="4.2" fill="#e2a93b"/><circle cx="357.6" cy="173.1" r="4.2" fill="#4cc38a"/><circle cx="632.0" cy="174.5" r="4.2" fill="#e2a93b"/><circle cx="632.0" cy="212.6" r="4.2" fill="#4cc38a"/>
+
+  <text x="352.0" y="370" text-anchor="middle" fill="#9aa1ab" font-size="11.5" font-family="Inter,system-ui,sans-serif">
+    Inter-Cluster Bridge Angle θ (radians, Rzz(θ))
+  </text>
+  <text x="24" y="198.0" text-anchor="middle" fill="#9aa1ab" font-size="11.5" font-family="Inter,system-ui,sans-serif" transform="rotate(-90 24 198.0)">
+    Shot-Matched RMSE @ 4,000 shots
+  </text>
+
+  <rect x="86" y="80" width="248" height="48" rx="8" fill="#15171b" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="100" cy="96" r="4.5" fill="#e2a93b"/>
+  <text x="112" y="100" fill="#eceef1" font-size="11.5" font-family="Inter,system-ui,sans-serif">Qiskit LightSABRE L3</text>
+  <circle cx="100" cy="114" r="4.5" fill="#4cc38a"/>
+  <text x="112" y="118" fill="#eceef1" font-size="11.5" font-family="Inter,system-ui,sans-serif">Route-or-Cut LightSABRE</text>
+
+  <rect x="656" y="68" width="256" height="260" rx="10" fill="#111316" stroke="rgba(255,255,255,0.08)"/>
+  <text x="670" y="94" fill="#eceef1" font-size="12.5" font-weight="600" font-family="Inter,system-ui,sans-serif">
+    θ Sweep (Speedup &gt; 1 = RoC)
+  </text>
+  <line x1="670" y1="106" x2="898" y2="106" stroke="rgba(255,255,255,0.08)"/>
+  <g font-family="ui-monospace,Menlo,monospace" font-size="11.5">
+    <text x="670" y="130" fill="#eceef1">θ=0.10</text><text x="746" y="130" fill="#5ad1e6">Γ=2.1×</text><text x="898" y="130" text-anchor="end" fill="#4cc38a">1.27×</text><text x="670" y="160" fill="#eceef1">θ=0.20</text><text x="746" y="160" fill="#5ad1e6">Γ=3.8×</text><text x="898" y="160" text-anchor="end" fill="#4cc38a">1.29×</text><text x="670" y="190" fill="#eceef1">θ=0.35</text><text x="746" y="190" fill="#5ad1e6">Γ=8.1×</text><text x="898" y="190" text-anchor="end" fill="#4cc38a">1.28×</text><text x="670" y="220" fill="#eceef1">θ=0.55</text><text x="746" y="220" fill="#5ad1e6">Γ=17.5×</text><text x="898" y="220" text-anchor="end" fill="#4cc38a">1.26×</text><text x="670" y="250" fill="#eceef1">θ=0.85</text><text x="746" y="250" fill="#5ad1e6">Γ=39.2×</text><text x="898" y="250" text-anchor="end" fill="#4cc38a">1.27×</text><text x="670" y="280" fill="#eceef1">θ=1.57</text><text x="746" y="280" fill="#5ad1e6">Γ=81.0×</text><text x="898" y="280" text-anchor="end" fill="#4cc38a">1.33×</text>
+  </g>
+</svg>

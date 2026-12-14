@@ -1,0 +1,248 @@
+{
+  "backend": "fake_torino",
+  "workload": "12q Clustered QAOA (p=2, bridge Rzz(0.20))",
+  "exact_expectation": 0.47863059338277414,
+  "is_cut": true,
+  "reason": "Automatically cut 2 bridge gate(s) (Gamma=3.81x <= 10.0x) into 2 physically disjoint heavy-hex patches.",
+  "qpd_gamma_1": 1.9525553351744747,
+  "qpd_gamma_sq": 3.812472336918305,
+  "naive_post_cz_gamma_sq": 6561,
+  "cut_gates": [
+    {
+      "inst_index": 32,
+      "op_name": "rzz",
+      "params": [
+        0.2
+      ],
+      "qubits": [
+        1,
+        7
+      ],
+      "islands": [
+        0,
+        1
+      ],
+      "gamma": 1.3973386615901224
+    },
+    {
+      "inst_index": 65,
+      "op_name": "rzz",
+      "params": [
+        0.2
+      ],
+      "qubits": [
+        4,
+        10
+      ],
+      "islands": [
+        0,
+        1
+      ],
+      "gamma": 1.3973386615901224
+    }
+  ],
+  "monolithic_l3": {
+    "phys_qubits": [
+      46,
+      47,
+      55,
+      63,
+      64,
+      65,
+      66,
+      73,
+      81,
+      82,
+      83,
+      84
+    ],
+    "cz": 188,
+    "ecr": 0,
+    "two_q": 188,
+    "sx": 369,
+    "x": 1,
+    "rz": 249,
+    "depth": 213,
+    "depth_2q": 71,
+    "est_fidelity": 0.15888644361343404,
+    "noisy_mean": 0.2292727272727273,
+    "noisy_se": 0.002808861583918383
+  },
+  "route_or_cut": {
+    "num_cuts": 2,
+    "islands": [
+      {
+        "island_id": 0,
+        "global_qubits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "phys_qubits": [
+          62,
+          63,
+          64,
+          65,
+          73,
+          82
+        ],
+        "stats": {
+          "cz": 79,
+          "ecr": 0,
+          "two_q": 79,
+          "sx": 161,
+          "x": 1,
+          "rz": 110,
+          "depth": 207,
+          "depth_2q": 63
+        },
+        "est_fidelity": 0.5702039264138593
+      },
+      {
+        "island_id": 1,
+        "global_qubits": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "phys_qubits": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          35
+        ],
+        "stats": {
+          "cz": 78,
+          "ecr": 0,
+          "two_q": 78,
+          "sx": 150,
+          "x": 2,
+          "rz": 115,
+          "depth": 187,
+          "depth_2q": 57
+        },
+        "est_fidelity": 0.5178654678230653
+      }
+    ],
+    "total_cz": 157,
+    "total_sx": 311,
+    "max_2q_depth": 63,
+    "combined_est_fidelity": 0.29528892310686194,
+    "noisy_mean": 0.2957846886571268
+  },
+  "trials_per_budget": 200,
+  "results": [
+    {
+      "shots": 500,
+      "mono_mean": 0.23084363636363636,
+      "mono_bias": -0.24778695701913778,
+      "mono_std": 0.013336399774743693,
+      "mono_rmse": 0.24814380171578143,
+      "roc_mean": 0.29338741456270717,
+      "roc_bias": -0.18524317882006697,
+      "roc_std": 0.033175987259459354,
+      "roc_rmse": 0.18817592353792215,
+      "winner": "ROUTE-OR-CUT",
+      "rmse_speedup": 1.3186798664270898
+    },
+    {
+      "shots": 1000,
+      "mono_mean": 0.22847045454545456,
+      "mono_bias": -0.2501601388373196,
+      "mono_std": 0.009761797887382366,
+      "mono_rmse": 0.2503495781854068,
+      "roc_mean": 0.2959754379069657,
+      "roc_bias": -0.18265515547580846,
+      "roc_std": 0.024896677721774542,
+      "roc_rmse": 0.18433570234945199,
+      "winner": "ROUTE-OR-CUT",
+      "rmse_speedup": 1.3581176895987837
+    },
+    {
+      "shots": 2000,
+      "mono_mean": 0.22936659090909092,
+      "mono_bias": -0.24926400247368322,
+      "mono_std": 0.006584528625843502,
+      "mono_rmse": 0.2493505206859187,
+      "roc_mean": 0.2956319656730054,
+      "roc_bias": -0.1829986277097687,
+      "roc_std": 0.015725618815900257,
+      "roc_rmse": 0.18366969362245314,
+      "winner": "ROUTE-OR-CUT",
+      "rmse_speedup": 1.357602965236483
+    },
+    {
+      "shots": 4000,
+      "mono_mean": 0.22950056818181822,
+      "mono_bias": -0.24913002520095592,
+      "mono_std": 0.004759237411642272,
+      "mono_rmse": 0.24917525267503116,
+      "roc_mean": 0.2972470395689981,
+      "roc_bias": -0.18138355381377602,
+      "roc_std": 0.012307849553945226,
+      "roc_rmse": 0.1817985680332888,
+      "winner": "ROUTE-OR-CUT",
+      "rmse_speedup": 1.3706117455743938
+    },
+    {
+      "shots": 10000,
+      "mono_mean": 0.22947718181818177,
+      "mono_bias": -0.24915341156459236,
+      "mono_std": 0.0030070118908393393,
+      "mono_rmse": 0.24917146587076183,
+      "roc_mean": 0.2963248565594467,
+      "roc_bias": -0.18230573682332746,
+      "roc_std": 0.007243569147416235,
+      "roc_rmse": 0.1824488657849639,
+      "winner": "ROUTE-OR-CUT",
+      "rmse_speedup": 1.3657057543149536
+    },
+    {
+      "shots": 25000,
+      "mono_mean": 0.22947127272727272,
+      "mono_bias": -0.24915932065550142,
+      "mono_std": 0.0020502509238788068,
+      "mono_rmse": 0.24916771376066682,
+      "roc_mean": 0.295521238034998,
+      "roc_bias": -0.18310935534777611,
+      "roc_std": 0.004786878434934825,
+      "roc_rmse": 0.18317160164720742,
+      "winner": "ROUTE-OR-CUT",
+      "rmse_speedup": 1.360296637251496
+    },
+    {
+      "shots": 64000,
+      "mono_mean": 0.22936794034090913,
+      "mono_bias": -0.249262653041865,
+      "mono_std": 0.0013191762420841804,
+      "mono_rmse": 0.2492661263114126,
+      "roc_mean": 0.2960733430253345,
+      "roc_bias": -0.18255725035743964,
+      "roc_std": 0.0032390058382804235,
+      "roc_rmse": 0.18258583833664427,
+      "winner": "ROUTE-OR-CUT",
+      "rmse_speedup": 1.3651996703699767
+    },
+    {
+      "shots": 200000,
+      "mono_mean": 0.2293363590909091,
+      "mono_bias": -0.24929423429186504,
+      "mono_std": 0.000699621092251454,
+      "mono_rmse": 0.24929521109217415,
+      "roc_mean": 0.29572084244176194,
+      "roc_bias": -0.1829097509410122,
+      "roc_std": 0.0017851581445422822,
+      "roc_rmse": 0.18291841855033658,
+      "winner": "ROUTE-OR-CUT",
+      "rmse_speedup": 1.3628764837783223
+    }
+  ]
+}

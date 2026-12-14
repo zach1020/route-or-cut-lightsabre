@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "route-or-cut-lightsabre"
+version = "0.1.0"
+description = "Pre-decomposition Route-or-Cut LightSABRE: divide-and-conquer NISQ circuit cutting and disjoint heavy-hex patch routing."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "qiskit>=2.0",
+    "qiskit-aer>=0.15",
+    "qiskit-ibm-runtime>=0.30",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["route_or_cut*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
